@@ -1,4 +1,4 @@
-# Antoine L'Hote - Website Deploy Package (v10)
+# Antoine L'Hote - Website Deploy Package (v11)
 
 index.html + assets/ (21 photos, og-image), robots.txt, sitemap.xml.
 Deploy: upload folder to web root, or drag into Netlify / Cloudflare Pages.
